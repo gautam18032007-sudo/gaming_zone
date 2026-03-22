@@ -1,0 +1,17 @@
+# Build / OS
+node_modules/
+dist/
+.DS_Store
+.vscode/
+
+# Logs
+*.log
+
+# Env
+.env
+
+# IDE
+*.suo
+*.user
+*.userosscache
+*.sln.docstates

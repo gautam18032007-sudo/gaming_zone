@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaming Zone</title>
+
+<style>
+:root {
+  --bg: #0d0d0d;
+  --text: white;
+  --card: #1a1a1a;
+  --accent: #00ffcc;
+}
+
+body.light {
+  --bg: #ffffff;
+  --text: #410cff;
+  --card: #00000051;
+  --accent: #0022ffd3;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.2s;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 25px;
+  background: black;
+  border-bottom: 2px solid var(--accent);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Flying Logo */
+.logo {
+  display: inline-block;
+  white-space: nowrap;
+ animation: fly 4s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite;
+}
+
+@keyframes fly {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Toggle Button */
+.toggle {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  cursor: pointer;
+  padding: 8px 12px;
+  background: var(--accent);
+  border-radius: 8px;
+  color: black;
+  font-weight: bold;
+}
+
+/* NAV */
+nav {
+  text-align: center;
+  padding: 10px;
+  background: #111;
+}
+
+nav a {
+  color: var(--accent);
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 15px;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* CARDS */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 15px;
+  overflow: hidden;
+  animation: float 3s ease-in-out infinite;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px var(--accent);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+  text-align: center;
+}
+
+.btn {
+  padding: 20px 30px;
+  background: var(--accent);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+  text-align: center;
+  padding: 30px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: rgb(0, 0, 0);
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1 class="logo">🎮 <span class="brand">Gaming Zone</span></h1>
+    <div class="made">
+    Made by <a href="https://www.linkedin.com/in/gautam-sharma-188516330?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Gautam</a> & <a href="https://www.linkedin.com/in/diwakarbhagat?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Diwakar</a>
+  </div>
+  <div class="toggle" onclick="toggleMode()">🌙</div>
+</header>
+
+<style>
+header .brand {
+  background: linear-gradient(45deg, #d055e3, #5bc3e9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+header .made {
+  position: absolute;
+  left: 20px;
+  top: 25px;
+  font-size: 14px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #00ffcc; }
+  to { text-shadow: 0 0 15px #ff5bc6; }
+}
+</style>
+
+<nav>
+  <span class="menu">&#9776;</span>
+  <a href="#">Home</a>
+  <a href="#games">Games</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="hero">
+  <h1>Welcome to Gaming Zone</h1>
+  
+<img src="https://imgs.search.brave.com/NhHaS7wPKa3rW2-O_HJWMZRDTWjZkOqpSBfwDani54o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/dmludGFnZS1iYWRn/ZS1oYW5kLWhvbGRp/bmctam95c3RpY2st/dmVjdG9yLWlsbHVz/dHJhdGlvbi1yb3Vu/ZC1sYWJlbC13aXRo/LWdhbWVwYWRfNzQ4/NTUtMTEyMjQuanBn/P3NlbXQ9YWlzX2h5/YnJpZCZ3PTc0MCZx/PTgw" alt="Gaming Banner"> 
+<style> .hero img
+   { 
+  width: 100%;
+   max-width: 100px;
+    height: auto;
+     border-radius: 20px;
+     } 
+    </style>
+<p>Play your favorite games and explore new adventures!</p>
+</section>
+
+<section id="games" class="container">
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/inR4htorHhV2pk3Qd1IlH5MgrQnslaNneWRs6vLY1vo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvZnJl/ZS1maXJlLWRlc2t0/b3AtYXJtZWQtcGly/YXRlcy1sM3IxbWgx/M3Z1NWQ2ZmZvLmpw/Zw">
+    <div class="card-content">
+      <h2>Free Fire</h2>
+      <p>Battle royale survival game.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/wUR19574RSZ4JCwarEkFxE62qq02VlW4WIS5_KHD2LE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzk0L2U0/LzE4Lzk0ZTQxOGU2/M2Y1OTE4NDQ3NDVj/YTY2YjViZTgyM2I3/LmpwZw">
+    <div class="card-content">
+      <h2>Valorant</h2>
+      <p>Strategy + shooting gameplay.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/9upx-0LXrM1q_hgoz9Up7PFmWrKoxwVQXU9TpUV4Apw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvMTI4/MHg3MjAtbWluZWNy/YWZ0LWdyYXBoaWMt/cHJvbW8tNnd1cmdx/MXowNDJnZXprdC5q/cGc">
+    <div class="card-content">
+      <h2>Minecraft</h2>
+      <p>Creative open world game.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/3abb7E2yxPXnnG2sYjeSP79vPmC5_dte_FWaRSe1WLo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk1EYzRZMlU1/TW1VdE4yWXhaUzAw/WkRJNUxUazJaR1l0/WVdWaVpUSmtZV001/T0ROaVhrRXlYa0Zx/Y0djQC5qcGc">
+    <div class="card-content">
+      <h2>Candy Crush Saga</h2>
+      <p>A top-rated match-3 puzzle game with millions of players worldwide.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/NIqJplatjEZZLX6DMC0Q4xnOCcVIXjURLaHCPwWev40/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA0Lzk1LzU0LzY5/LzM2MF9GXzQ5NTU0/Njk3M19yVlIxSzlW/clpTQWpUdkNnN3RU/dVNSR2RSTUg0bmZn/Ty5qcGc">
+    <div class="card-content">
+      <h2>Roblox</h2>
+      <p>Create, play and share games on this massive platform.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/rZSFxqJBy86dJwce9cCBzNnIwZPsPqj4LApHrs8Yd3U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvNzE3/MjkyNy5qcGc">
+    <div class="card-content">
+      <h2>Ludo King</h2>
+      <p>Classic Indian board game loved by millions.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/LDvEEcj37XX8LuiurXAPTua8elrbewBOr5kNShmjxgk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/d2FsbHBhcGVyc2Fm/YXJpLmNvbS80NS84/Ny9TQXNNOFBYLmpw/Zw">
+    <div class="card-content">
+      <h2>Subway Surfers</h2>
+      <p>Endless running game full of fun and speed.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/92pc0ge3zNAv6r7gRuGRdyJR0tyLGRI5_aHUnxg-8RQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzc2L2M4/L2NmLzc2YzhjZmYx/OWIzNDNhNzRlNjc3/NDA2YTdmZjU0YWQ4/LmpwZw">
+    <div class="card-content">
+      <h2>Clash of Clans</h2>
+      <p>Build your village and fight epic clan wars.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/l9vtxYGMkxv3CnmoJZF1SibLokK5lzqjPSade5MAu6I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaWxs/Y2xpbWJyYWNpbmcu/Y29tLmluL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI1LzEyL2hp/bGwtY2xpbWItcmFj/aW5nLW1vZC1hcGst/MTAyNHg0OTQud2Vi/cA">
+    <div class="card-content">
+      <h2>Hill Climb Racing</h2>
+      <p>Drive through hills and reach new distances.</p>
+      <button class="btn">Play</button>
+    </div>
+  </div>
+ <section id="games" class="container"></section>
+</section>
+</section>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>Gaming Zone with smooth UI and animations.</p>
+</section>
+
+<footer>
+  <p class="credit">✨ © 2026 <span class="brand">Gaming Hub</span> 🎮<br>
+  Made with <a href="https://www.linkedin.com/in/gautam-sharma-188516330?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Gautam</a> & <a href="https://www.linkedin.com/in/diwakarbhagat?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Diwakar</a>
+</footer>
+<style>
+footer .credit {
+  font-size: 16px;
+  line-height: 1.6;
+}
+footer .brand {
+  background: linear-gradient(45deg, #ff00e6, #74ffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+footer .made {
+  display: inline-block;
+  margin-top: 5px;
+  animation: glow 2s infinite alternate;
+}
+@keyframes glow {
+  from { text-shadow: 0 0 5px #f16fd9; }
+  to { text-shadow: 0 0 15px #67cbec; }
+}
+</style>
+<script>
+function toggleMode() {
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
